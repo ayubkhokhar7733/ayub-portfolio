@@ -92,6 +92,28 @@ export const profile = {
 
 export const projects: ProjectItem[] = [
   {
+    id: 'stratabio-llm-models',
+    title: 'StrataBio: Delta G & Delta Delta G Models',
+    subtitle: 'Custom Biotech LLM Training & Evaluation (85% to 90% Accuracy)',
+    category: 'AI & Automation',
+    year: '2025 - 2026',
+    featured: true,
+    summary:
+      'Trained and evaluated two specialized LLM models (Delta G and Delta Delta G) for stratabio.com, reaching 85% to 90% predictive accuracy on domain-specific biotech tasks.',
+    problem:
+      'Off-the-shelf foundation models lacked the domain precision needed for specialized binding energy (Delta G) and mutation stability change (Delta Delta G) workflows at StrataBio.',
+    architecture:
+      'Designed end-to-end training and evaluation pipelines in Python, curating domain datasets, fine-tuning two dedicated models (Delta G and Delta Delta G), and validating outputs against held-out benchmarks.',
+    highlights: [
+      'Trained two dedicated production models: Delta G and Delta Delta G for stratabio.com',
+      'Achieved 85% to 90% accuracy through structured dataset curation, fine-tuning, and iterative evaluation',
+      'Built reproducible Python training, validation, and inference workflows for biotech research use',
+    ],
+    stack: ['Python', 'LLM Training', 'Fine-Tuning', 'Model Evaluation', 'Biotech AI'],
+    liveUrl: 'https://stratabio.com',
+    liveLabel: 'StrataBio',
+  },
+  {
     id: 'mcp-shield',
     title: 'MCP-Shield',
     subtitle: 'Zero-Dependency AI Agent Security Auditor',
@@ -239,26 +261,6 @@ export const projects: ProjectItem[] = [
     githubUrl: 'https://github.com/Ayubkhokhar/expense-manager',
   },
   {
-    id: 'voice-generator',
-    title: 'AI Voice Generation Studio',
-    subtitle: 'Gemini-Powered Speech Synthesis Web App',
-    category: 'AI & Automation',
-    year: '2025',
-    summary:
-      'Interactive React and TypeScript web application for generating and previewing AI voiceovers using the Gemini API.',
-    problem:
-      'Content creators needed a lightweight browser interface to experiment with AI voice synthesis without complex audio DAWs.',
-    architecture:
-      'Vite + React + TypeScript frontend integrating Gemini API services with clean audio playback controls and reusable presets.',
-    highlights: [
-      'Clean TypeScript architecture with modular service layer',
-      'Direct Gemini API integration for fast audio generation',
-      'Shipped across multiple iterations (voice-generator & voice-generation-pro)',
-    ],
-    stack: ['React', 'TypeScript', 'Vite', 'Gemini API'],
-    githubUrl: 'https://github.com/Ayubkhokhar/voice-generator',
-  },
-  {
     id: 'property-booking-suite',
     title: 'Property & Booking Mobile Suite',
     subtitle: 'Flutter Real Estate & React Native Booking Applications',
@@ -359,14 +361,14 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: 'AI, Security & Automation',
-    description: 'Practical AI workflows, MCP security tooling, and CI pipelines.',
+    description: 'Custom LLM training, MCP security tooling, and automated CI pipelines.',
     items: [
-      'Gemini API',
-      'Imagen API',
+      'LLM Training & Fine-Tuning',
+      'Model Evaluation (85-90% Acc)',
+      'Gemini & Imagen APIs',
       'MCP Tooling & Auditing',
       'GitHub Actions CI/CD',
       'OAuth2 Automation',
-      'YouTube & LinkedIn APIs',
       'Web Scraping (Python)',
     ],
   },

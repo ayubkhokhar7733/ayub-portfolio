@@ -50,30 +50,30 @@ export const profile = {
   name: 'Ayub Khokhar',
   initials: 'AK',
   handle: '@Ayubkhokhar',
-  role: 'Senior Full Stack Engineer & AI Automation Builder',
-  secondaryRole: 'COO at Webpenter LLC',
-  availability: 'Open to Remote Engineering & Leadership Roles',
-  location: 'Remote Worldwide',
-  email: 'ayub@webpenter.com',
+  role: 'Senior Full Stack & Mobile Engineer',
+  secondaryRole: 'Full Stack, Mobile & AI Automation',
+  availability: 'Open to Full-Time Remote Engineering Roles',
+  location: 'Lahore, Pakistan (Remote Worldwide)',
+  email: 'ayubkhokhar786@gmail.com',
   avatarUrl: 'https://avatars.githubusercontent.com/u/90768330?v=4',
   links: {
     github: 'https://github.com/Ayubkhokhar',
     linkedin: 'https://www.linkedin.com/in/ayub-khokhar-424800219/',
     website: 'https://www.webpenter.com',
   },
-  headline: 'Building production web apps, mobile products, and AI automation tools.',
-  bio: 'Full Stack Developer and COO at Webpenter LLC with 10+ years of experience shipping software for global clients. I work across the full lifecycle: React, Vue, TypeScript, PHP/Laravel, Python, mobile apps, and AI-powered developer tooling. I care about clean architecture, reliable shipping, and measurable business outcomes.',
+  headline: 'Building scalable web apps, mobile products, and AI automation tools.',
+  bio: 'Senior Full Stack and Mobile Engineer with 6+ years of hands-on production experience and 200+ projects delivered for global teams. I build end-to-end digital products across React, Vue, TypeScript, Node.js, PHP/Laravel, Flutter, React Native, and Python AI pipelines. I care about clean architecture, reliable shipping, and solving real product problems.',
   stats: [
-    { value: '10+', label: 'Years in Production' },
-    { value: '$100K+', label: 'Client Projects Delivered' },
-    { value: '15+', label: 'Open-Source & Public Repos' },
-    { value: 'Full Stack', label: 'Web, Mobile & AI Systems' },
+    { value: '200+', label: 'Projects Delivered' },
+    { value: '6+ Yrs', label: 'Production Engineering' },
+    { value: '15+', label: 'Public GitHub Repos' },
+    { value: 'Full Stack', label: 'Web, Mobile & AI' },
   ],
   terminalLines: [
-    { prompt: 'whoami', output: 'Ayub Khokhar - Senior Full Stack Engineer & COO' },
+    { prompt: 'whoami', output: 'Ayub Khokhar - Senior Full Stack & Mobile Engineer' },
     { prompt: 'cat stack.txt', output: 'TypeScript, React, Vue, Node.js, PHP/Laravel, Python, React Native, Flutter' },
     { prompt: 'ls latest-shipped/', output: 'mcp-shield/  invoice-generator-apk/  linkedin-auto-post/  kyle-baugh-real-estate/' },
-    { prompt: 'status --remote', output: 'ONLINE | Available for Full-Stack, AI Engineering & Technical Lead roles' },
+    { prompt: 'status --remote', output: 'ONLINE | Ready for Remote Senior Full Stack, Mobile & AI Engineer roles' },
   ],
 };
 
@@ -246,86 +246,70 @@ export const projects: ProjectItem[] = [
     githubUrl: 'https://github.com/Ayubkhokhar/voice-generator',
   },
   {
-    id: 'webpenter-agency',
-    title: 'Webpenter LLC & Proprietary Apps',
-    subtitle: 'Agency Platform, Flutter Real Estate & Booking Apps',
-    category: 'Full Stack & Web',
-    year: '2020 - Present',
+    id: 'property-booking-suite',
+    title: 'Property & Booking Mobile Suite',
+    subtitle: 'Flutter Real Estate & React Native Booking Applications',
+    category: 'Mobile & Offline',
+    year: '2022 - 2025',
     summary:
-      'Official company platform and proprietary mobile products (Flutter real estate app and React Native booking app) led as COO and Senior Developer.',
+      'Production cross-platform mobile applications built in Flutter and React Native for property discovery, listings, and accommodation booking.',
     problem:
-      'Scaling an engineering agency requires both a high-converting client storefront and reusable proprietary products for recurring real estate and hospitality clients.',
+      'Clients in real estate and hospitality needed fast native iOS and Android apps backed by real-time search, authentication, and booking workflows.',
     architecture:
-      'Custom WordPress/PHP web presence paired with proprietary Flutter + Firebase real estate solutions and React Native + Node.js booking platforms.',
+      'Modular Flutter + Firebase real estate app and React Native + Node.js booking platform designed for rapid white-label deployment.',
     highlights: [
-      'Led engineering and business operations delivering $100K+ in client projects',
-      'Shipped proprietary Flutter real estate app and React Native booking platform',
-      'Managed cross-functional engineering delivery with Jira, Asana, GitHub, and Slack',
+      'Engineered Flutter + Firebase real estate listing and search workflows',
+      'Built React Native + Node.js accommodation booking flows',
+      'Delivered as part of 200+ shipped client web and mobile engagements',
     ],
-    stack: ['PHP', 'Laravel', 'WordPress', 'Flutter', 'React Native', 'Node.js'],
-    liveUrl: 'https://www.webpenter.com',
-    liveLabel: 'Visit Webpenter',
+    stack: ['Flutter', 'Dart', 'Firebase', 'React Native', 'Node.js', 'PHP/Laravel'],
   },
 ];
 
 export const experience: ExperienceItem[] = [
   {
-    period: 'Present',
-    role: 'COO & Senior Full Stack Developer',
-    company: 'Webpenter LLC',
+    period: '2023 - Present',
+    role: 'Technical Lead & Senior Full Stack Engineer',
+    company: 'Webpenter Inc',
     companyUrl: 'https://www.webpenter.com',
-    location: 'Remote',
+    location: 'Lahore, Pakistan (Remote)',
     summary:
-      'Leading software engineering, product architecture, and day-to-day company operations across client engagements and internal AI/mobile products.',
+      'Leading full-stack web, mobile, and AI automation architecture across SaaS builds and international client products.',
     achievements: [
-      'Direct technical architecture and delivery across full-stack web, mobile (React Native & Flutter), and AI automation systems.',
-      'Oversee engineering workflows, code reviews, CI/CD pipelines, and client communication across distributed teams.',
-      'Built internal developer security tools (MCP-Shield) and serverless AI automation pipelines.',
+      'Architected and shipped web and mobile applications using React, Vue 3, TypeScript, Node.js, PHP/Laravel, Flutter, and React Native.',
+      'Led engineering delivery and code reviews across distributed developer teams, contributing to 200+ shipped projects.',
+      'Built internal developer security tools (MCP-Shield) and zero-cost serverless AI automation pipelines on GitHub Actions.',
     ],
     stack: ['React', 'Vue.js', 'TypeScript', 'Node.js', 'PHP/Laravel', 'Python', 'AI/MCP'],
   },
   {
-    period: '2020 - Present',
-    role: 'Senior Business Developer & Technical Lead',
-    company: 'Webpenter LLC',
+    period: '2021 - 2023',
+    role: 'Full Stack Web & Mobile Developer',
+    company: 'Webpenter Inc',
     companyUrl: 'https://www.webpenter.com',
     location: 'Remote',
     summary:
-      'Bridging technical scoping and client acquisition, translating business goals into clear engineering roadmaps and delivered revenue.',
+      'Built custom web platforms, REST APIs, SaaS dashboards, and cross-platform mobile apps for international startups and SMBs.',
     achievements: [
-      'Closed and delivered over $100K+ in client software projects across web, e-commerce, and mobile.',
-      'Scoped technical proposals, architecture estimates, and milestone delivery plans for international clients.',
-      'Established long-term client retainers and agency delivery standards using Jira, Asana, and Slack.',
+      'Engineered full-stack applications in PHP/Laravel, React, Vue.js, and Node.js with relational databases and third-party API integrations.',
+      'Developed cross-platform mobile apps in Flutter and React Native for real estate and booking workflows.',
+      'Scoped technical requirements directly with founders and product owners, delivering over $100K+ in completed software milestones.',
     ],
-    stack: ['Technical Scoping', 'Client Delivery', 'Upwork Growth', 'Jira', 'Asana'],
+    stack: ['PHP', 'Laravel', 'React', 'Vue.js', 'Flutter', 'React Native', 'MySQL'],
   },
   {
-    period: '2018 - 2020',
-    role: 'Full Stack Web Developer',
-    company: 'Client & Agency Delivery',
+    period: '2020 - 2021',
+    role: 'Web Developer & Project Coordinator',
+    company: 'Webpenter Inc',
     location: 'Remote',
     summary:
-      'Designed and built custom web applications, APIs, and business portals for international clients.',
+      'Transitioned into software engineering, shipping custom WordPress/PHP solutions, responsive interfaces, and managing agile sprint delivery.',
     achievements: [
-      'Engineered full-stack applications using PHP, Laravel, Vue.js, React, and relational databases.',
-      'Built custom booking, appointment, and CRM workflows tailored to client operations.',
-      'Improved page load speed, mobile responsiveness, and deployment reliability across client sites.',
+      'Built custom WordPress themes, plugins, appointment systems, and responsive HTML/CSS/JS interfaces.',
+      'Coordinated engineering sprints, QA testing, and client deployments using GitHub, Jira, Asana, and Slack.',
+      'Improved page performance, mobile usability, and deployment reliability across production websites.',
     ],
-    stack: ['PHP', 'Laravel', 'JavaScript', 'Vue.js', 'React', 'MySQL'],
-  },
-  {
-    period: '2016 - 2018',
-    role: 'WordPress Developer',
-    company: 'Web Development & Custom Themes',
-    location: 'Remote',
-    summary:
-      'Specialized in custom WordPress themes, plugin engineering, performance tuning, and bespoke client websites.',
-    achievements: [
-      'Developed custom WordPress themes and plugins from scratch without bloated page-builder overhead.',
-      'Built responsive HTML email templates and custom client dashboards.',
-      'Maintained production WordPress deployments, security hardening, and migrations.',
-    ],
-    stack: ['WordPress', 'PHP', 'HTML5', 'CSS3', 'JavaScript'],
+    stack: ['WordPress', 'PHP', 'JavaScript', 'HTML5/CSS3', 'Git/GitHub', 'Jira'],
   },
 ];
 
@@ -346,8 +330,8 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: 'Backend & CMS',
-    description: 'Production APIs, relational backends, and custom WordPress engineering.',
+    title: 'Backend & Databases',
+    description: 'Production APIs, relational backends, and custom CMS engineering.',
     items: [
       'Node.js',
       'Express',
@@ -362,7 +346,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: 'AI, Security & Automation',
-    description: 'Practical AI workflows, MCP security tooling, and zero-cost CI pipelines.',
+    description: 'Practical AI workflows, MCP security tooling, and CI pipelines.',
     items: [
       'Gemini API',
       'Imagen API',
@@ -374,16 +358,16 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: 'Leadership & Delivery',
-    description: 'Shipping on time, scoping accurately, and running distributed teams.',
+    title: 'Engineering & Delivery',
+    description: 'Clean Git workflows, cloud deployments, and remote collaboration.',
     items: [
-      'Technical Architecture',
-      'Agency Operations (COO)',
-      'Client Scoping ($100K+)',
+      'System Architecture',
+      'Technical Leadership',
+      'Code Reviews & QA',
       'Git & GitHub Workflows',
       'Vercel Deployment',
       'Jira & Asana',
-      'Agile / Scrum',
+      'Agile / Remote Teams',
     ],
   },
 ];
@@ -392,25 +376,25 @@ export const services: ServiceItem[] = [
   {
     title: 'Full-Stack Web Engineering',
     description:
-      'End-to-end product development using React, Vue, TypeScript, Node.js, and PHP/Laravel with clean deployment on Vercel or cloud servers.',
-    deliverables: ['Production SPAs & dashboards', 'REST APIs & serverless functions', 'Performance & SEO optimization'],
+      'End-to-end feature and product development using React, Vue, TypeScript, Node.js, and PHP/Laravel with clean deployment on Vercel or cloud servers.',
+    deliverables: ['Production SPAs & SaaS dashboards', 'REST APIs & serverless functions', 'Performance & SEO optimization'],
   },
   {
     title: 'AI Agents & Workflow Automation',
     description:
-      'Practical automation that removes manual bottlenecks, from Gemini-powered content engines to MCP security auditing and scheduled GitHub Actions pipelines.',
+      'Practical automation that removes manual bottlenecks, from Gemini-powered pipelines to MCP security auditing and scheduled GitHub Actions workflows.',
     deliverables: ['LLM & Gemini API integrations', 'Zero-server GitHub Actions pipelines', 'Custom CLI & developer tools'],
   },
   {
     title: 'Cross-Platform Mobile & Offline Apps',
     description:
-      'Mobile and offline-first software built with React Native (Expo), Flutter, or Capacitor PWAs so teams can work reliably anywhere.',
+      'Mobile and offline-first software built with React Native (Expo), Flutter, or Capacitor PWAs so users get reliable native performance anywhere.',
     deliverables: ['iOS & Android builds (EAS / APK)', 'Offline-first PWA architecture', 'Bilingual RTL/LTR localization'],
   },
   {
-    title: 'Technical Leadership & Operations',
+    title: 'Technical Ownership & Remote Collaboration',
     description:
-      'Hands-on engineering management that connects technical execution directly to revenue, client trust, and predictable shipping.',
-    deliverables: ['Architecture reviews & roadmaps', 'Distributed team management', 'Client scoping & delivery ownership'],
+      'Clear async communication, accurate scoping, and full ownership from architecture to production release in distributed engineering teams.',
+    deliverables: ['Clean architecture & PR reviews', 'Predictable sprint execution', 'Direct product & stakeholder alignment'],
   },
 ];

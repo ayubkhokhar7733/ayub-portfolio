@@ -4,7 +4,6 @@ import {
   Check,
   Copy,
   Github,
-  Globe,
   Linkedin,
   Mail,
   Send,
@@ -48,7 +47,7 @@ export function ContactSection() {
               Let's build something solid
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-base">
-              Available for remote Senior Full Stack Engineer, AI Automation Engineer, and Technical Lead roles, as well as select consulting engagements.
+              Open to full-time remote Senior Full Stack Engineer, Mobile Engineer, and AI Automation Engineer roles worldwide.
             </p>
 
             {/* Copyable email card */}
@@ -84,7 +83,7 @@ export function ContactSection() {
             </div>
 
             {/* Links */}
-            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1">
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1">
               <a
                 href={profile.links.linkedin}
                 target="_blank"
@@ -107,19 +106,6 @@ export function ContactSection() {
                 <span className="inline-flex items-center gap-2.5">
                   <Github className="h-4 w-4 text-emerald-500" />
                   GitHub Repositories
-                </span>
-                <ArrowUpRight className="h-4 w-4 text-zinc-400" />
-              </a>
-
-              <a
-                href={profile.links.website}
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center justify-between rounded-xl border border-zinc-200/90 bg-white px-4 py-3 text-sm font-medium text-zinc-800 transition-colors hover:border-emerald-500/40 dark:border-zinc-800/90 dark:bg-surface dark:text-zinc-200"
-              >
-                <span className="inline-flex items-center gap-2.5">
-                  <Globe className="h-4 w-4 text-emerald-500" />
-                  Webpenter LLC
                 </span>
                 <ArrowUpRight className="h-4 w-4 text-zinc-400" />
               </a>

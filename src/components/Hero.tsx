@@ -4,7 +4,6 @@ import {
   Check,
   Copy,
   Github,
-  Globe,
   Linkedin,
   Mail,
   MapPin,
@@ -83,15 +82,6 @@ export function Hero() {
               >
                 <Linkedin className="h-4 w-4" />
                 LinkedIn
-              </a>
-              <a
-                href={profile.links.website}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 transition-colors hover:text-zinc-950 dark:hover:text-white"
-              >
-                <Globe className="h-4 w-4" />
-                webpenter.com
               </a>
               <span className="inline-flex items-center gap-1.5">
                 <MapPin className="h-4 w-4 text-emerald-500" />

@@ -9,7 +9,7 @@ export function Footer() {
             {profile.name}
           </span>
           <span>•</span>
-          <span>Senior Full Stack Engineer & COO</span>
+          <span>{profile.role}</span>
         </div>
 
         <div className="flex items-center gap-5">
@@ -30,12 +30,10 @@ export function Footer() {
             LinkedIn
           </a>
           <a
-            href={profile.links.website}
-            target="_blank"
-            rel="noreferrer"
+            href={`mailto:${profile.email}`}
             className="hover:text-zinc-950 dark:hover:text-white"
           >
-            Webpenter
+            Email
           </a>
           <span>&copy; {new Date().getFullYear()}</span>
         </div>

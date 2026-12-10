@@ -67,7 +67,7 @@ export const profile = {
   secondaryRole: 'Full Stack, Mobile & AI Automation',
   availability: 'Open to Full-Time Remote Engineering Roles',
   location: 'Lahore, Pakistan (Remote Worldwide)',
-  email: 'ayubkhokhar786@gmail.com',
+  email: 'ayubkhokhar7733@gmail.com',
   phoneDisplay: '+92 343 6490003',
   phoneHref: 'tel:+923436490003',
   avatarUrl: '/avatar.jpg',

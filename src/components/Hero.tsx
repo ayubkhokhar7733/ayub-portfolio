@@ -99,7 +99,7 @@ export function Hero() {
                   <img
                     src={profile.avatarUrl}
                     alt={profile.name}
-                    className="h-10 w-10 rounded-full border border-zinc-200 object-cover dark:border-zinc-700"
+                    className="h-12 w-12 rounded-full border-2 border-emerald-500/40 object-cover object-top"
                   />
                   <div>
                     <div className="text-sm font-bold text-zinc-950 dark:text-white">

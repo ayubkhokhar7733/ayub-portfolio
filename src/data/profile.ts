@@ -68,7 +68,7 @@ export const profile = {
   availability: 'Open to Full-Time Remote Engineering Roles',
   location: 'Lahore, Pakistan (Remote Worldwide)',
   email: 'ayubkhokhar786@gmail.com',
-  avatarUrl: 'https://avatars.githubusercontent.com/u/90768330?v=4',
+  avatarUrl: '/avatar.jpg',
   links: {
     github: 'https://github.com/Ayubkhokhar',
     linkedin: 'https://www.linkedin.com/in/ayub-khokhar-424800219/',

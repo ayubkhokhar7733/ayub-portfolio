@@ -30,6 +30,14 @@ export function Footer() {
             LinkedIn
           </a>
           <a
+            href={profile.links.whatsapp}
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-zinc-950 dark:hover:text-white"
+          >
+            WhatsApp
+          </a>
+          <a
             href={`mailto:${profile.email}`}
             className="hover:text-zinc-950 dark:hover:text-white"
           >

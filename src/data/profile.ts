@@ -68,10 +68,13 @@ export const profile = {
   availability: 'Open to Full-Time Remote Engineering Roles',
   location: 'Lahore, Pakistan (Remote Worldwide)',
   email: 'ayubkhokhar786@gmail.com',
+  phoneDisplay: '+92 343 6490003',
+  phoneHref: 'tel:+923436490003',
   avatarUrl: '/avatar.jpg',
   links: {
     github: 'https://github.com/Ayubkhokhar',
     linkedin: 'https://www.linkedin.com/in/ayub-khokhar-424800219/',
+    whatsapp: 'https://wa.me/923436490003',
     website: 'https://www.webpenter.com',
   },
   headline: 'Building scalable web apps, mobile products, and AI automation tools.',

@@ -6,6 +6,8 @@ import {
   Github,
   Linkedin,
   Mail,
+  MessageCircle,
+  Phone,
   Send,
 } from 'lucide-react';
 import { profile } from '../data/profile';
@@ -79,6 +81,31 @@ export function ContactSection() {
                     </>
                   )}
                 </button>
+              </div>
+            </div>
+
+            {/* Phone & WhatsApp card */}
+            <div className="mt-3 rounded-2xl border border-zinc-200/90 bg-white p-5 dark:border-zinc-800/90 dark:bg-surface">
+              <div className="font-mono text-xs uppercase tracking-wider text-zinc-500">
+                Phone &amp; WhatsApp
+              </div>
+              <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
+                <a
+                  href={profile.phoneHref}
+                  className="inline-flex items-center gap-2 font-mono text-sm font-semibold text-zinc-950 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400"
+                >
+                  <Phone className="h-4 w-4 text-emerald-500" />
+                  {profile.phoneDisplay}
+                </a>
+                <a
+                  href={profile.links.whatsapp}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-700 transition-colors hover:bg-emerald-500/20 dark:text-emerald-300"
+                >
+                  <MessageCircle className="h-3.5 w-3.5" />
+                  WhatsApp
+                </a>
               </div>
             </div>
 

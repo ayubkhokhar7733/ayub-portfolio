@@ -46,6 +46,19 @@ export interface ServiceItem {
   deliverables: string[];
 }
 
+export interface AiWorkflowTool {
+  name: string;
+  tag: string;
+  description: string;
+  practices: string[];
+}
+
+export interface AiWorkflowStep {
+  step: string;
+  title: string;
+  detail: string;
+}
+
 export const profile = {
   name: 'Ayub Khokhar',
   initials: 'AK',
@@ -371,6 +384,80 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
 ];
+
+export const aiWorkflow = {
+  heading: 'How I use AI coding agents to ship faster without cutting corners',
+  intro:
+    'Modern engineering is about combining strong system fundamentals with agentic tooling. I use Claude Code, Cursor, and Antigravity IDE daily inside a structured workflow with clear repo rules, security auditing, and strict human review.',
+  tools: [
+    {
+      name: 'Claude Code',
+      tag: 'Terminal Agent',
+      description:
+        'Used directly in the terminal for multi-file refactors, backend migrations, debugging failing builds, and maintaining repo-level architecture instructions in CLAUDE.md.',
+      practices: [
+        'Repo-wide context via CLAUDE.md conventions',
+        'Automated test writing and build-error triage',
+        'Fast Git workflows, PR summaries, and diff checks',
+      ],
+    },
+    {
+      name: 'Cursor & Antigravity IDE',
+      tag: 'Agentic IDEs',
+      description:
+        'Used for end-to-end feature delivery, rapid UI/UX iteration, codebase exploration, and running parallel research, build, and live browser verification loops.',
+      practices: [
+        'Custom .cursorrules and reusable SKILL.md playbooks',
+        'Live UI verification and visual regression checks',
+        'Rapid prototyping from spec to production-ready code',
+      ],
+    },
+    {
+      name: 'MCP Tooling & Security',
+      tag: 'Protocol & Safety',
+      description:
+        'Connecting documentation, APIs, and workspace tools via Model Context Protocol servers while keeping local environments locked down with mcp-shield.',
+      practices: [
+        'Built mcp-shield to audit MCP configs in under 50ms',
+        'Blocks unpinned npx commands and shell injection risks',
+        'Scoped permissions and clean secret handling',
+      ],
+    },
+    {
+      name: 'Disciplined Engineering Loop',
+      tag: 'Quality First',
+      description:
+        'AI accelerates implementation, not accountability. Every generated change is verified against strict types, real runtime behavior, and clean architecture before merge.',
+      practices: [
+        'Zero blind copy-pasting: full manual diff review',
+        'Strict TypeScript, linting, and production build gates',
+        'Small, reversible commits built for team maintainability',
+      ],
+    },
+  ] as AiWorkflowTool[],
+  loop: [
+    {
+      step: '01',
+      title: 'Spec & Rules',
+      detail: 'Define scope, constraints, and CLAUDE.md / .cursorrules context.',
+    },
+    {
+      step: '02',
+      title: 'Agentic Build',
+      detail: 'Implement across files with Claude Code, Cursor, or Antigravity IDE.',
+    },
+    {
+      step: '03',
+      title: 'Audit & Verify',
+      detail: 'Run TypeScript checks, live browser tests, and mcp-shield audits.',
+    },
+    {
+      step: '04',
+      title: 'Review & Ship',
+      detail: 'Inspect every diff line by line, commit cleanly, and deploy to Vercel.',
+    },
+  ] as AiWorkflowStep[],
+};
 
 export const services: ServiceItem[] = [
   {

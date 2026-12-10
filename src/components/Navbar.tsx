@@ -9,9 +9,9 @@ interface NavbarProps {
 
 const navLinks = [
   { label: 'Projects', href: '#projects' },
+  { label: 'AI Workflow', href: '#ai-workflow' },
   { label: 'Experience', href: '#experience' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Services', href: '#services' },
   { label: 'Contact', href: '#contact' },
 ];
 

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { ProjectsSection } from './components/ProjectsSection';
+import { AiWorkflowSection } from './components/AiWorkflowSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { SkillsAndServices } from './components/SkillsAndServices';
 import { ContactSection } from './components/ContactSection';
@@ -25,6 +26,7 @@ export function App() {
       <main>
         <Hero />
         <ProjectsSection />
+        <AiWorkflowSection />
         <ExperienceSection />
         <SkillsAndServices />
         <ContactSection />

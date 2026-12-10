@@ -370,7 +370,7 @@ export const skillGroups: SkillGroup[] = [
       'GitHub Actions CI/CD',
       'OAuth2 Automation',
       'YouTube & LinkedIn APIs',
-      'Web Scraping (Cheerio/Python)',
+      'Web Scraping (Python)',
     ],
   },
   {
